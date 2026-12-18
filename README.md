@@ -105,16 +105,3 @@ Contributions, ideas, suggestions, and improvements are welcome!
 
 If you are interested in improving Neutron, feel free to fork this repository, explore the project, and submit a pull request.
 
-## 📄 License
-
-This project is distributed under the license specified in this repository. Please check the `LICENSE` file for details.
-
----
-
-<p align="center">
-  <b>NEUTRON</b>
-  <br>
-  One Platform. Every Intelligence.
-  <br><br>
-  <i>Bringing the power of multiple AI technologies together.</i>
-</p>
